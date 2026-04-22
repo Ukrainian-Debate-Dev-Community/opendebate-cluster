@@ -1,0 +1,8 @@
+hetzner.auto.tfvars
+.terraform
+terraform.tfstate
+terraform.tfstate.backup
+tfplans
+*.tfplan
+*.tfstate
+*.tfstate.*
